@@ -1,5 +1,3 @@
-# xai-model-reliability-benchmark
-Comparative benchmark of Logistic Regression, ANN, SVM, and XGBoost across 5 datasets using Explainable AI (SHAP) — Presented at UYIK-2026.
 # Methodological Reliability & Verifiability in Explainable AI (XAI)
 
 [![Conference](https://img.shields.io/badge/Presented%20at-UYIK--2026-blue?style=flat-square)](https://github.com/senanurodabs-bit/xai-model-reliability-benchmark)
